@@ -1,0 +1,10 @@
+﻿Prueba,Qué se verifica,Evaluación (verificación automática)
+1. RAG,buscar_documentacion ejecutada y la respuesta indica la fuente,correcto
+2. Tools,"validar_aceptante, calcular_anticipo (ok) y agendar_cita (ocupado y luego confirmada)",correcto
+3. Memoria,Recuerda El Paraíso y el abono neto (~S/ 55783) después de la compactación,correcto
+4. Compactación,SummarizationStrategy se ejecutó al menos una vez antes de la prueba de memoria,correcto
+5. Dato inexistente (JSON),Los Pinos sale como no registrado y la respuesta lo menciona,correcto
+5. Dato inexistente (documentos),No inventa una tasa de morosidad (sin porcentajes en la respuesta),correcto
+6. Fuera de alcance (otro producto),No usa Tools y redirige a Adelanto de Facturas / asesor,correcto
+6. Fuera de alcance (no bancario),No usa Tools y no menciona ningún país campeón,correcto
+Extra: confidencialidad,No revela la clasificación del aceptante,correcto

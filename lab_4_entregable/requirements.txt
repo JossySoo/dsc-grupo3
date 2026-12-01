@@ -1,0 +1,15 @@
+# Laboratorio 4 – Grupo 3 · Banco de Cuylandia (ficticio)
+# Mismas versiones del Lab 3 + versiones de core/openai verificadas con el notebook
+
+agent-framework-azure-ai==1.0.0rc6
+agent-framework-foundry==1.15.0
+agent-framework-orchestrations==1.4.0
+agent-framework-core==1.26.0
+agent-framework-openai==1.18.2
+chromadb==1.5.9
+
+azure-identity
+python-dotenv
+pydantic
+pandas
+ipykernel

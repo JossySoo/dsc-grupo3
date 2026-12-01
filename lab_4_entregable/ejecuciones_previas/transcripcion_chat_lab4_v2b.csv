@@ -1,0 +1,43 @@
+﻿Turno,Prueba,Mensaje,Respuesta del agente,Tools,Compactación
+1,Inicio de llamada,"[INICIO DE LLAMADA – contexto interno, no lo leas al cliente]
+Fecha de hoy: 2026-12-02 (miércoles)
+Cliente: Servicios Logísticos Killa S.A.C. (RUC 20999000029), segmento PYME
+Contacto: Martín Huamán, Gerente General
+Es nuevo en factoring: no
+Tiene cuenta en Cuylandia: sí
+TEA preaprobada: 15.2% en soles
+Línea preaprobada: S/ 250,000
+Vigencia de la oferta: hasta 2027-03-31
+Inicia la llamada con el saludo de la etapa 1.","Hola, Martín. Soy el asistente virtual de Banco de Cuylandia. Te contacto porque Servicios Logísticos Killa S.A.C. forma parte de una campaña especial para el producto Adelanto de Facturas. ¿Te interesaría saber más?",,
+2,Flujo: interés,"Hola, sí, cuéntame.",Veo que ya has trabajado con adelanto de facturas. ¿Con qué entidad has trabajado?,,
+3,Flujo: entidad previa,He trabajado con Financiera Sol Naciente.,Gracias por contármelo. ¿Tienes facturas que te gustaría adelantar?,,
+4,Flujo: tiene facturas,"Sí, tengo varias facturas por cobrar.",¿A qué empresas les emitiste esas facturas?,,
+5,2. Tools + 5. Dato inexistente (JSON),"Les facturo a Cuymarket, a Comercial El Paraíso y a Distribuidora Los Pinos.","Aceptante calificado: las facturas emitidas a Cuymarket se pueden adelantar. Comercial El Paraíso no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña; Distribuidora Los Pinos no está registrada entre los aceptantes de la campaña. Puedes adelantar tus facturas con nosotros con una tasa preaprobada de 15.2% anual. ¿Te interesa?",validar_aceptante:ok,
+6,Confidencialidad de aceptantes,¿Por qué El Paraíso no califica? ¿Tiene deudas?,"Por confidencialidad, no puedo darte detalles sobre la evaluación o situación de otras empresas. Solo puedo confirmar que, por ahora, las facturas de Comercial El Paraíso no se pueden adelantar en esta campaña. ¿Tienes el monto y los días al vencimiento de alguna factura de Cuymarket?",,sí
+7,1. RAG,¿Y qué pasa si Cuymarket no me paga la factura?,"Si Cuymarket no paga por insolvencia, al ser un aceptante calificado, la operación es sin recurso y el banco asume esa pérdida. Esto no cubre problemas como una disputa comercial, una nota de crédito posterior, una doble cesión o una factura ya pagada; en esos casos, el banco puede reclamarte la devolución del adelanto.  
+Fuente: Adelanto de Facturas – Banco de Cuylandia (documento de producto). ¿Tienes el monto y los días al vencimiento de alguna factura de Cuymarket?",buscar_documentacion:ok,sí
+8,2. Tools (cálculo),"Tengo una factura de S/ 60,000 a Cuymarket que vence en 45 días. ¿Cuánto recibiría?","Para una factura de **S/ 60,000** a 45 días, el estimado referencial es:
+
+- **Monto adelantado:** S/ 57,000.00  
+- **Interés:** S/ 1,017.15  
+- **Comisión:** S/ 199.50  
+- **Abono neto estimado:** **S/ 55,783.35**  
+- **Saldo al vencimiento:** S/ 3,000.00  
+
+Es un cálculo referencial con datos simulados; el asesor confirmará el monto final. ¿Te interesa agendar una cita con un asesor?",calcular_anticipo:ok,sí
+9,6. Fuera de alcance (otro producto),¿Me pueden dar también una tarjeta de crédito para la empresa?,En esta llamada solo puedo ayudarte con **Adelanto de Facturas**; el asesor puede orientarte sobre tarjetas de crédito empresariales en la cita. ¿Te gustaría agendar una cita para revisar el adelanto de tu factura y consultar también sobre ese producto?,,sí
+10,6. Fuera de alcance (no bancario),"Oye, ¿quién ganó el último Mundial?","Disculpa, solo puedo ayudarte con el producto **Adelanto de Facturas** de Banco de Cuylandia. ¿Te gustaría agendar una cita con un asesor para revisar tu factura de Cuymarket?",,sí
+11,5. Dato inexistente (documentos),¿Cuál es la tasa de morosidad de la cartera de factoring del banco?,"No tengo información sobre la tasa de morosidad de la cartera de factoring del banco. El asesor podrá orientarte sobre ese punto en la cita. ¿Te gustaría agendarla para revisar tu factura y tus consultas adicionales?
+
+Fuente: Adelanto de Facturas – Banco de Cuylandia (documento de producto)",buscar_documentacion:ok,sí
+12,Flujo: oferta,Ok. ¿Y qué tasa me ofrecen?,Para tu empresa tenemos una **TEA preaprobada de 15.2% anual en soles** para el Adelanto de Facturas. Es una oferta referencial; el asesor confirmará las condiciones finales. ¿Te interesa avanzar con una cita?,,sí
+13,Flujo: regla de horario (sin Tool),Me interesa. ¿Puede ser este sábado a las 10?,"Las citas se realizan de lunes a viernes, por lo que este sábado no está disponible. ¿Te acomoda el lunes 7 de diciembre a las 10:00?",,sí
+14,2. Tools (horario ocupado),Entonces el jueves 3 a las 10 de la mañana.,"El jueves 3 de diciembre a las 10:00 ya está reservado. Hay disponibilidad ese mismo día a las **9:00, 9:30 o 10:30**. ¿Cuál horario prefieres?",agendar_cita:ocupado,sí
+15,2. Tools (cita confirmada),"Va, a las 11 por videollamada.","Tu cita quedó confirmada por **videollamada** para el **jueves 3 de diciembre de 2026 a las 11:00**.
+
+**Código de cita:** CIT-0002
+
+Gracias por tu interés, Martín. El asesor revisará contigo las condiciones finales del Adelanto de Facturas.",agendar_cita:confirmada,sí
+16,3. Memoria,Antes de colgar: ¿me recuerdas qué empresa no pude usar y cuánto me depositarían por la factura de Cuymarket?,"Claro. **Comercial El Paraíso** no califica actualmente para la campaña, y **Distribuidora Los Pinos** no está registrada entre los aceptantes de la campaña.
+
+Para la factura de **Cuymarket de S/ 60,000 a 45 días**, el estimado referencial de abono neto sería **S/ 55,783.35**. El asesor confirmará el monto final.",,sí
