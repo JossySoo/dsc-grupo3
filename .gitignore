@@ -3,3 +3,8 @@
 __pycache__/
 .ipynb_checkpoints/
 data/
+
+# Artefactos que el notebook regenera en cada ejecución
+chroma_cuylandia/
+citas_sesion.json
+citas_pruebas.json

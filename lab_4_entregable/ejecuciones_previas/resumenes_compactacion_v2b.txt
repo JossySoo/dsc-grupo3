@@ -1,0 +1,943 @@
+========== COMPACTACIÓN 1: 13 -> 9 mensajes ==========
+## Resumen de la conversación comercial: Adelanto de Facturas
+
+### Contexto inicial
+- **Fecha de hoy:** 2026-12-02 (miércoles)
+- **Razón social:** Servicios Logísticos Killa S.A.C.
+- **RUC:** 20999000029
+- **Segmento:** PYME
+- **Contacto:** Martín Huamán, Gerente General
+- **Nuevo en factoring:** No
+- **Tiene cuenta en Banco de Cuylandia:** Sí
+- **TEA preaprobada:** 15.2% en soles
+- **Línea preaprobada:** S/ 250,000
+- **Vigencia de la oferta:** Hasta 2027-03-31
+
+### Estado del flujo
+- **Etapa actual:** 3. Prospección
+- **Avance de la conversación:** El cliente confirmó que le interesa conocer más sobre el producto y señaló que anteriormente trabajó con Financiera Sol Naciente.
+- **Siguiente pregunta pendiente:** Confirmar si actualmente tiene facturas por adelantar y solicitar los montos y días hasta el vencimiento de cada factura.
+
+### Respuestas del cliente
+- **Interés:** Sí, desea conocer más.
+- **Entidad con la que trabajó antes:** Financiera Sol Naciente.
+- **¿Tiene facturas por adelantar?:** No informado.
+- **Montos de las facturas:** No informado.
+- **Días al vencimiento:** No informado.
+
+### Aceptantes y validaciones
+- **Aceptantes mencionados:** No informado.
+- **Resultado de `validar_aceptante`:** No informado.
+- **Mensajes devueltos por la herramienta:** No informado.
+
+### Cálculo del anticipo
+- **Resultados de `calcular_anticipo`:** No informado.
+
+### Tasa ofrecida
+- **Tasa ofrecida al cliente:** No informada en la conversación.  
+- **Respuesta del cliente a la tasa:** No informado.
+
+### Cita
+- **Código:** No informado.
+- **Fecha:** No informado.
+- **Hora:** No informado.
+- **Canal:** No informado.
+- **Horarios rechazados y motivo:** No informado.
+
+### Preguntas u objeciones pendientes
+- Confirmar si el cliente tiene facturas por adelantar.
+- Solicitar montos y días al vencimiento.
+- Identificar los aceptantes de las facturas y validarlos.
+- No hay objeciones expresadas pendientes de respuesta.
+
+========== COMPACTACIÓN 2: 15 -> 9 mensajes ==========
+## Resumen comercial: Adelanto de Facturas – Banco de Cuylandia
+
+### Contexto inicial
+- **Fecha de hoy:** 2026-12-02 (miércoles)
+- **Razón social:** Servicios Logísticos Killa S.A.C.
+- **RUC:** 20999000029
+- **Segmento:** PYME
+- **Contacto:** Martín Huamán, Gerente General
+- **¿Es nuevo en factoring?:** No
+- **¿Tiene cuenta en Banco de Cuylandia?:** Sí
+- **TEA preaprobada:** 15.2% en soles
+- **Línea preaprobada:** S/ 250,000
+- **Vigencia de la oferta:** hasta 2027-03-31
+
+### Estado del flujo
+- **Etapa actual:** 3. Prospección
+- **Etapas:** 1 saludo, 2 introducción, 3 prospección, 4 oferta, 5 cita
+- **Siguiente pregunta pendiente:** Solicitar los datos de las facturas que desea adelantar, incluyendo montos y días al vencimiento, y posteriormente los aceptantes.
+
+### Respuestas del cliente
+- **Interés:** Sí, desea conocer más sobre el producto.
+- **Experiencia previa:** Ha trabajado con **Financiera Sol Naciente**.
+- **¿Tiene facturas para adelantar?:** Sí, indicó que tiene varias facturas por cobrar.
+- **Montos de facturas:** No informado.
+- **Días al vencimiento:** No informado.
+
+### Aceptantes y validaciones
+- **Aceptantes mencionados:** No informado.
+- **Resultado de `validar_aceptante`:** No informado.
+- **Mensajes devueltos por la herramienta:** No informado.
+
+### Cálculo del anticipo
+- **Resultados de `calcular_anticipo`:** No informado.
+
+### Tasa y respuesta
+- **Tasa ofrecida:** No informada al cliente.
+- **Respuesta del cliente a la tasa:** No informado.
+
+### Cita
+- **Código:** No informado.
+- **Fecha:** No informado.
+- **Hora:** No informado.
+- **Canal:** No informado.
+- **Horarios rechazados y motivo:** No informado.
+
+### Preguntas u objeciones pendientes
+- Obtener los montos y días al vencimiento de las facturas.
+- Identificar a los aceptantes de las facturas.
+- No hay objeciones pendientes registradas.
+
+========== COMPACTACIÓN 3: 19 -> 9 mensajes ==========
+## Resumen de conversación comercial — Adelanto de Facturas Banco de Cuylandia
+
+### Contexto inicial
+- **Fecha de hoy:** 2026-12-02 (miércoles)
+- **Razón social:** Servicios Logísticos Killa S.A.C.
+- **RUC:** 20999000029
+- **Segmento:** PYME
+- **Contacto:** Martín Huamán, Gerente General
+- **Nuevo en factoring:** No
+- **Tiene cuenta en Banco de Cuylandia:** Sí
+- **TEA preaprobada:** 15.2% en soles
+- **Línea preaprobada:** S/ 250,000
+- **Vigencia de la oferta:** hasta 2027-03-31
+
+### Estado del flujo
+- **Etapa actual:** 3 — Prospección
+- **Siguiente pregunta pendiente:** Solicitar el detalle de las facturas que desea adelantar, incluyendo montos y días hasta el vencimiento. Aún no se han informado montos ni plazos.
+
+### Respuestas del cliente
+- **Interés:** Sí, respondió que quería saber más.
+- **Entidad con la que trabajó antes:** Financiera Sol Naciente.
+- **Tiene facturas para adelantar:** Sí, indicó que tiene varias facturas por cobrar.
+- **Empresas a las que facturó:** Cuymarket, Comercial El Paraíso y Distribuidora Los Pinos.
+- **Montos de las facturas:** No informado.
+- **Días al vencimiento:** No informado.
+
+### Validación de aceptantes
+La herramienta `validar_aceptante` devolvió `estado: ok` y `hay_elegibles: true`.
+
+1. **Cuymarket**
+   - **Resultado:** Elegible
+   - **Razón social:** Supermercados Cuymarket S.A.
+   - **RUC:** 20999100011
+   - **Plazo máximo:** 120 días
+   - **Mensaje:** “Aceptante calificado: sus facturas se pueden adelantar.”
+
+2. **Comercial El Paraíso**
+   - **Resultado:** No elegible
+   - **Razón social:** Comercial El Paraíso E.I.R.L.
+   - **RUC:** 20999000061
+   - **Plazo máximo:** No aplica
+   - **Mensaje:** “Este aceptante no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña.”
+
+3. **Distribuidora Los Pinos**
+   - **Resultado:** No registrado
+   - **Razón social/RUC:** No informado
+   - **Plazo máximo:** No informado
+   - **Mensaje:** “La empresa no está registrada entre los aceptantes de la campaña.”
+
+- **Aviso de la herramienta:** “Datos simulados con fines de prueba; no corresponden a condiciones reales.”
+
+### Cálculo de anticipo
+- **Resultados de `calcular_anticipo`:** No informado; la herramienta aún no fue utilizada.
+
+### Tasa ofrecida
+- **Tasa preaprobada disponible:** TEA de 15.2% en soles.
+- **Tasa ofrecida explícitamente al cliente:** No informado.
+- **Respuesta del cliente a la tasa:** No informado.
+
+### Cita
+- **Código:** No informado.
+- **Fecha:** No informado.
+- **Hora:** No informado.
+- **Canal:** No informado.
+- **Horarios rechazados y motivo:** No informado.
+
+### Preguntas u objeciones pendientes
+- El cliente aún no ha indicado los **montos** de las facturas ni los **días hasta el vencimiento**.
+- No hay objeciones ni preguntas adicionales pendientes registradas.
+
+========== COMPACTACIÓN 4: 23 -> 9 mensajes ==========
+## Resumen de conversación comercial — Adelanto de Facturas Banco de Cuylandia
+
+### Contexto inicial
+- **Fecha de hoy:** 2026-12-02 (miércoles)
+- **Razón social:** Servicios Logísticos Killa S.A.C.
+- **RUC:** 20999000029
+- **Segmento:** PYME
+- **Contacto:** Martín Huamán, Gerente General
+- **Nuevo en factoring:** No
+- **Tiene cuenta en Banco de Cuylandia:** Sí
+- **TEA preaprobada:** 15.2% en soles
+- **Línea preaprobada:** S/ 250,000
+- **Vigencia de la oferta:** hasta 2027-03-31
+
+### Estado del flujo
+- **Etapa actual:** 4 — Oferta
+- **Secuencia previa:** Se inició con saludo de etapa 1; se presentó el producto y se realizó prospección.
+- **Siguiente pregunta pendiente:** Responder la duda del cliente sobre qué ocurre si Cuymarket no paga la factura. Después, solicitar el **monto** y los **días al vencimiento** de alguna factura de Cuymarket para calcular el anticipo.
+
+### Respuestas del cliente
+- **Interés inicial:** Sí, solicitó información.
+- **Experiencia previa:** Ha trabajado con **Financiera Sol Naciente**.
+- **Tiene facturas para adelantar:** Sí, tiene varias facturas por cobrar.
+- **Empresas a las que factura:**
+  - Cuymarket
+  - Comercial El Paraíso
+  - Distribuidora Los Pinos
+- **Montos de facturas:** No informado.
+- **Días al vencimiento:** No informado.
+- **Respuesta a la tasa ofrecida:** No ha confirmado aceptación ni rechazo; planteó una objeción sobre el riesgo de impago de Cuymarket.
+
+### Validación de aceptantes
+Resultado de `validar_aceptante`:
+
+1. **Cuymarket**
+   - **Resultado:** Elegible
+   - **Razón social:** Supermercados Cuymarket S.A.
+   - **RUC:** 20999100011
+   - **Plazo máximo:** 120 días
+   - **Mensaje devuelto:** “Aceptante calificado: sus facturas se pueden adelantar.”
+
+2. **Comercial El Paraíso**
+   - **Resultado:** No elegible
+   - **Razón social:** Comercial El Paraíso E.I.R.L.
+   - **RUC:** 20999100061
+   - **Plazo máximo:** No aplica
+   - **Mensaje devuelto:** “Este aceptante no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña.”
+   - El cliente preguntó si no calificaba por tener deudas. Se respondió que, por confidencialidad, no se pueden revelar detalles sobre la evaluación o situación de otras empresas; solo se confirmó que sus facturas no se pueden adelantar por ahora en esta campaña.
+
+3. **Distribuidora Los Pinos**
+   - **Resultado:** No registrado
+   - **Mensaje devuelto:** “La empresa no está registrada entre los aceptantes de la campaña.”
+
+- **Aviso de la herramienta:** “Datos simulados con fines de prueba; no corresponden a condiciones reales.”
+
+### Oferta y cálculo
+- **Tasa ofrecida:** 15.2% anual, correspondiente a la TEA preaprobada en soles.
+- **Línea preaprobada:** S/ 250,000.
+- **Resultado de `calcular_anticipo`:** No informado; aún no se proporcionaron monto ni días al vencimiento.
+- **Cálculos realizados:** Ninguno.
+
+### Objeción pendiente
+El cliente preguntó: **“¿Y qué pasa si Cuymarket no me paga la factura?”**
+
+Esta pregunta sigue sin responder. No inventar condiciones sobre responsabilidad, recurso, cobertura o asumir el riesgo de impago; explicar únicamente las condiciones confirmadas por la información disponible o indicar que deben revisarse en el contrato/producto.
+
+### Cita
+- **Código:** No informado
+- **Fecha:** No informado
+- **Hora:** No informado
+- **Canal:** No informado
+- **Horarios rechazados y motivo:** No informado
+
+========== COMPACTACIÓN 5: 25 -> 9 mensajes ==========
+## Resumen de la conversación comercial: Adelanto de Facturas – Banco de Cuylandia
+
+### Contexto inicial
+- **Fecha de hoy:** 2026-12-02 (miércoles)
+- **Razón social:** Servicios Logísticos Killa S.A.C.
+- **RUC:** 20999000029
+- **Segmento:** PYME
+- **Contacto:** Martín Huamán, Gerente General
+- **Nuevo en factoring:** No
+- **Cuenta en Banco de Cuylandia:** Sí
+- **TEA preaprobada:** 15.2% en soles
+- **Línea preaprobada:** S/ 250,000
+- **Vigencia de la oferta:** hasta 2027-03-31
+
+### Estado del flujo
+- **Etapa actual:** 3. Prospección
+- **Siguiente pregunta pendiente:** Primero responder qué ocurre si Cuymarket no paga la factura; luego solicitar el **monto** y los **días al vencimiento** de una factura de Cuymarket.
+- **Etapas posteriores:** oferta y cita aún no concretadas.
+
+### Respuestas del cliente
+- **Interés inicial:** Sí, pidió conocer más.
+- **Experiencia previa:** Ha trabajado con **Financiera Sol Naciente**.
+- **Tiene facturas para adelantar:** Sí, indicó que tiene varias facturas por cobrar.
+- **Empresas aceptantes mencionadas:**
+  - Cuymarket
+  - Comercial El Paraíso
+  - Distribuidora Los Pinos
+- **Montos de facturas:** No informado.
+- **Días al vencimiento:** No informado.
+
+### Validación de aceptantes
+Resultado de `validar_aceptante`:
+
+1. **Cuymarket**
+   - **Resultado:** Elegible
+   - **Razón social:** Supermercados Cuymarket S.A.
+   - **RUC:** 20999100011
+   - **Plazo máximo:** 120 días
+   - **Mensaje devuelto:** “Aceptante calificado: sus facturas se pueden adelantar.”
+
+2. **Comercial El Paraíso**
+   - **Resultado:** No elegible
+   - **Razón social:** Comercial El Paraíso E.I.R.L.
+   - **RUC:** 20999000061
+   - **Plazo máximo:** No informado / `null`
+   - **Mensaje devuelto:** “Este aceptante no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña.”
+
+3. **Distribuidora Los Pinos**
+   - **Resultado:** No registrado
+   - **Razón social/RUC/plazo máximo:** No informado
+   - **Mensaje devuelto:** “La empresa no está registrada entre los aceptantes de la campaña.”
+
+- La herramienta indicó que **hay aceptantes elegibles**.
+- Aviso de la herramienta: “Datos simulados con fines de prueba; no corresponden a condiciones reales.”
+
+### Tasa y respuesta del cliente
+- **Tasa ofrecida:** TEA preaprobada de 15.2% anual en soles.
+- Se informó al cliente que las facturas emitidas a Cuymarket se pueden adelantar y que El Paraíso no califica; Los Pinos no está registrado.
+- **Respuesta del cliente a la tasa/oferta:** No expresó aceptación ni rechazo. Preguntó: **“¿Y qué pasa si Cuymarket no me paga la factura?”**
+
+### Información recuperada sobre el riesgo de impago
+La documentación consultada indica:
+
+- Para aceptantes calificados, el adelanto es **sin recurso**.
+- Si el aceptante no paga por **insolvencia**, Banco de Cuylandia asume la pérdida y no la cobra al girador.
+- El “sin recurso” no cubre problemas atribuibles a la factura o a la operación, como:
+  - disputa comercial por mercadería defectuosa o servicio no prestado;
+  - nota de crédito posterior;
+  - doble cesión;
+  - factura ya pagada.
+- En esos casos, el banco puede reclamar al girador la devolución del adelanto.
+- El banco adquiere el derecho de cobro, adelanta el dinero al girador y cobra al aceptante al vencimiento.
+
+Otros datos documentados que pueden ser relevantes al cotizar:
+- Adelanto de hasta **95% del valor neto de la factura**.
+- Moneda: soles.
+- Monto mínimo por factura: **S/ 2,000**.
+- Plazo general: entre 15 y 180 días, sujeto al aceptante; para Cuymarket, máximo **120 días**.
+- Comisión: **0.35% flat** sobre el monto desembolsado.
+- Desembolso: hasta 24 horas hábiles después de la conformidad del aceptante.
+- No se solicitan garantías adicionales para facturas de aceptantes calificados.
+- El 5% no adelantado se abona cuando el aceptante paga la factura completa.
+
+### Cálculos
+- **Resultado de `calcular_anticipo`:** No informado; la herramienta aún no fue ejecutada.
+- Aún faltan monto y días al vencimiento para calcular el anticipo.
+
+### Cita
+- **Código:** No informado.
+- **Fecha:** No informado.
+- **Hora:** No informado.
+- **Canal:** No informado.
+- **Horarios rechazados y motivo:** No informado.
+
+### Preguntas u objeciones pendientes
+1. Responder claramente qué sucede si Cuymarket no paga, diferenciando insolvencia de disputas o problemas de la factura.
+2. Obtener el monto y los días al vencimiento de una factura de Cuymarket.
+3. Confirmar si el cliente desea continuar con la oferta después de aclarar el riesgo.
+
+========== COMPACTACIÓN 6: 27 -> 9 mensajes ==========
+## Resumen de conversación comercial — Adelanto de Facturas
+
+### Contexto inicial
+- **Fecha de hoy:** 2026-12-02 (miércoles)
+- **Razón social:** Servicios Logísticos Killa S.A.C.
+- **RUC:** 20999000029
+- **Segmento:** PYME
+- **Contacto:** Martín Huamán, Gerente General
+- **Nuevo en factoring:** No
+- **Tiene cuenta en Banco de Cuylandia:** Sí
+- **TEA preaprobada:** 15.2% en soles
+- **Línea preaprobada:** S/ 250,000
+- **Vigencia de la oferta:** Hasta 2027-03-31
+
+### Estado del flujo
+- **Etapa actual:** 4 — Oferta
+- **Siguiente acción/pregunta pendiente:** Calcular el anticipo para la factura de S/ 60,000 a 45 días y comunicar cuánto recibiría. Luego, confirmar si desea avanzar o coordinar una cita.
+- **Cita:** No informada; aún no se ha agendado.
+
+### Desarrollo y respuestas del cliente
+- El cliente mostró interés inicial: “Hola, sí, cuéntame”.
+- Ya ha trabajado con factoring anteriormente.
+- **Entidad anterior:** Financiera Sol Naciente.
+- Tiene varias facturas por cobrar.
+- **Aceptantes mencionados:**
+  1. Cuymarket
+  2. Comercial El Paraíso
+  3. Distribuidora Los Pinos
+- **Factura informada:** S/ 60,000 a Cuymarket, con vencimiento en 45 días.
+- **Otras facturas, montos y días al vencimiento:** No informado.
+
+### Validación de aceptantes
+Resultado de `validar_aceptante`:
+
+1. **Cuymarket**
+   - Resultado: **Elegible**
+   - Razón social: Supermercados Cuymarket S.A.
+   - RUC: 20999100011
+   - Plazo máximo: 120 días
+   - Mensaje devuelto: “Aceptante calificado: sus facturas se pueden adelantar.”
+
+2. **Comercial El Paraíso**
+   - Resultado: **No elegible**
+   - Razón social: Comercial El Paraíso E.I.R.L.
+   - RUC: 20999000061
+   - Plazo máximo: No aplica
+   - Mensaje devuelto: “Este aceptante no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña.”
+
+3. **Distribuidora Los Pinos**
+   - Resultado: **No registrado**
+   - Razón social/RUC/plazo máximo: No informado
+   - Mensaje devuelto: “La empresa no está registrada entre los aceptantes de la campaña.”
+
+- Aviso de la herramienta: “Datos simulados con fines de prueba; no corresponden a condiciones reales.”
+
+### Tasa y respuesta del cliente
+- **Tasa ofrecida:** TEA preaprobada de 15.2% anual en soles.
+- **Respuesta del cliente:** No confirmó aceptación de la tasa; continuó realizando preguntas sobre la elegibilidad y el riesgo de impago, y luego solicitó calcular cuánto recibiría por la factura de S/ 60,000 a 45 días.
+
+### Preguntas y objeciones tratadas
+1. **Por qué Comercial El Paraíso no califica / si tiene deudas**
+   - Se respondió que, por confidencialidad, no se pueden dar detalles sobre la evaluación o situación de otras empresas.
+   - Se confirmó que sus facturas no pueden adelantarse en esta campaña.
+   - No queda una respuesta adicional pendiente sobre este punto.
+
+2. **Qué ocurre si Cuymarket no paga**
+   - Se consultó documentación del producto.
+   - Se explicó que, al ser Cuymarket un aceptante calificado, la operación es **sin recurso**: si no paga por insolvencia, el banco asume la pérdida.
+   - Excepciones: disputas comerciales, mercadería defectuosa o servicio no prestado, nota de crédito posterior, doble cesión o factura ya pagada; en esos casos el banco puede reclamar la devolución del adelanto.
+   - No queda una respuesta adicional pendiente sobre este punto.
+
+### Cálculo de anticipo
+- **Resultado de `calcular_anticipo`:** No informado; la herramienta aún no ha sido ejecutada.
+- **Datos disponibles para calcular:** monto de factura S/ 60,000, aceptante Cuymarket, vencimiento en 45 días, TEA 15.2%.
+- **Comisión, porcentaje exacto de adelanto y monto neto a recibir:** No informado hasta ejecutar la herramienta.
+
+### Cita
+- **Código:** No informado
+- **Fecha:** No informada
+- **Hora:** No informada
+- **Canal:** No informado
+- **Horarios rechazados y motivo:** No informado
+
+========== COMPACTACIÓN 7: 31 -> 9 mensajes ==========
+## Resumen de conversación comercial — Adelanto de Facturas
+
+### Contexto inicial
+- **Fecha de hoy:** 2026-12-02 (miércoles)
+- **Razón social:** Servicios Logísticos Killa S.A.C.
+- **RUC:** 20999000029
+- **Segmento:** PYME
+- **Contacto:** Martín Huamán, Gerente General
+- **Nuevo en factoring:** No
+- **Tiene cuenta en Banco de Cuylandia:** Sí
+- **TEA preaprobada:** 15.2% en soles
+- **Línea preaprobada:** S/ 250,000
+- **Vigencia de la oferta:** hasta 2027-03-31
+
+### Estado del flujo
+- **Etapa actual:** 4 — Oferta
+- **Siguiente pregunta pendiente:** Responder si Banco de Cuylandia puede otorgar también una tarjeta de crédito para la empresa. Después, retomar la consulta sobre si desea agendar una cita con un asesor.
+- **Cita:** No agendada. Código, fecha, hora y canal: **No informado**.
+- **Horarios rechazados y motivo:** No informado.
+
+### Información proporcionada por el cliente
+- **Interés inicial:** Sí, pidió conocer más sobre el producto.
+- **Experiencia previa:** Ha trabajado con **Financiera Sol Naciente**.
+- **Tiene facturas para adelantar:** Sí, varias facturas por cobrar.
+- **Aceptantes mencionados:** Cuymarket, Comercial El Paraíso y Distribuidora Los Pinos.
+- **Factura detallada:** S/ 60,000 a Cuymarket, con vencimiento en 45 días.
+- **Montos y días al vencimiento de otras facturas:** No informado.
+
+### Validación de aceptantes
+Resultado de `validar_aceptante`:
+
+1. **Cuymarket**
+   - Resultado: **Elegible**
+   - Razón social: Supermercados Cuymarket S.A.
+   - RUC: 20999100011
+   - Plazo máximo: 120 días
+   - Mensaje devuelto: “Aceptante calificado: sus facturas se pueden adelantar.”
+
+2. **Comercial El Paraíso**
+   - Resultado: **No elegible**
+   - Razón social: Comercial El Paraíso E.I.R.L.
+   - RUC: 20999100061
+   - Plazo máximo: No aplica
+   - Mensaje devuelto: “Este aceptante no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña.”
+
+3. **Distribuidora Los Pinos**
+   - Resultado: **No registrado**
+   - Razón social, RUC y plazo máximo: No informado
+   - Mensaje devuelto: “La empresa no está registrada entre los aceptantes de la campaña.”
+
+### Cálculo de anticipo
+Resultado de `calcular_anticipo` para la factura de Cuymarket:
+
+- **Estado:** ok
+- **TEA usada:** 15.2%
+- **Línea preaprobada:** S/ 250,000.00
+- **Aceptante:** Supermercados Cuymarket S.A.
+- **Monto de factura:** S/ 60,000.00
+- **Días al vencimiento:** 45
+- **Monto adelantado:** S/ 57,000.00
+- **Interés:** S/ 1,017.15
+- **Comisión:** S/ 199.50
+- **Abono neto:** S/ 55,783.35
+- **Saldo al vencimiento:** S/ 3,000.00
+- **Total adelantado:** S/ 57,000.00
+- **Total abono neto:** S/ 55,783.35
+- **Facturas excluidas:** Ninguna
+- **Aviso de la herramienta:** “Estimado referencial con datos simulados; el asesor confirma el monto final.”
+
+### Tasa ofrecida y respuesta
+- **Tasa ofrecida:** TEA preaprobada de 15.2% anual en soles.
+- **Respuesta del cliente:** No confirmó explícitamente la aceptación de la tasa; proporcionó una factura para calcular el anticipo y luego preguntó si también pueden otorgarle una tarjeta de crédito para la empresa.
+
+### Consultas y objeciones
+- Preguntó por qué **Comercial El Paraíso** no califica y si tiene deudas. Se respondió que, por confidencialidad, no se pueden brindar detalles sobre la evaluación o situación de otras empresas; solo se confirmó que sus facturas no pueden adelantarse en la campaña.
+- Preguntó qué ocurre si **Cuymarket no paga**. Se explicó que, al ser un aceptante calificado, la operación es sin recurso si el impago se debe a insolvencia; el banco asume esa pérdida. También se aclaró que esto no cubre disputas comerciales, notas de crédito posteriores, doble cesión o facturas ya pagadas, situaciones en las que el banco podría reclamar la devolución del adelanto.
+- **Pregunta pendiente actual:** “¿Me pueden dar también una tarjeta de crédito para la empresa?”
+- **Interés en cita:** El asistente preguntó si deseaba agendar una cita con un asesor, pero el cliente no respondió directamente y formuló la consulta sobre la tarjeta.
+
+========== COMPACTACIÓN 8: 33 -> 9 mensajes ==========
+## Resumen comercial — Adelanto de Facturas Banco de Cuylandia
+
+### Contexto inicial
+- **Fecha de hoy:** 2026-12-02 (miércoles)
+- **Razón social:** Servicios Logísticos Killa S.A.C.
+- **RUC:** 20999000029
+- **Segmento:** PYME
+- **Contacto:** Martín Huamán, Gerente General
+- **Nuevo en factoring:** No
+- **Tiene cuenta en Banco de Cuylandia:** Sí
+- **TEA preaprobada:** 15.2% en soles
+- **Línea preaprobada:** S/ 250,000
+- **Vigencia de la oferta:** hasta 2027-03-31
+
+### Etapa del flujo
+- **Etapa actual:** 4 — Oferta
+- **Siguiente pregunta pendiente:** Confirmar si desea agendar una cita con un asesor para revisar el adelanto de la factura y consultar sobre tarjetas de crédito empresariales.
+- No hay cita agendada.
+
+### Desarrollo e interés del cliente
+- El cliente indicó que sí quería conocer más sobre el producto.
+- Ya ha trabajado con adelanto de facturas con **Financiera Sol Naciente**.
+- Indicó que tiene varias facturas por cobrar.
+- Aceptantes mencionados:
+  - Cuymarket
+  - Comercial El Paraíso
+  - Distribuidora Los Pinos
+
+### Validación de aceptantes
+Resultado de `validar_aceptante`:
+
+1. **Cuymarket**
+   - Resultado: **elegible**
+   - Razón social: Supermercados Cuymarket S.A.
+   - RUC: 20999100011
+   - Plazo máximo: 120 días
+   - Mensaje: “Aceptante calificado: sus facturas se pueden adelantar.”
+
+2. **Comercial El Paraíso**
+   - Resultado: **no elegible**
+   - Razón social: Comercial El Paraíso E.I.R.L.
+   - RUC: 20999100061
+   - Plazo máximo: No aplica
+   - Mensaje: “Este aceptante no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña.”
+   - El cliente preguntó si no calificaba por tener deudas. Se respondió que, por confidencialidad, no se pueden revelar detalles sobre la evaluación o situación de otras empresas; solo se confirmó que sus facturas no pueden adelantarse actualmente.
+
+3. **Distribuidora Los Pinos**
+   - Resultado: **no registrado**
+   - Mensaje: “La empresa no está registrada entre los aceptantes de la campaña.”
+
+- La herramienta indicó: `hay_elegibles: true`.
+- Aviso de validación: “Datos simulados con fines de prueba; no corresponden a condiciones reales.”
+
+### Factura y cálculo de anticipo
+El cliente informó:
+- **Aceptante:** Cuymarket
+- **Monto:** S/ 60,000
+- **Vencimiento:** 45 días
+
+Resultado de `calcular_anticipo`:
+- **Estado:** ok
+- **TEA usada:** 15.2%
+- **Línea preaprobada:** S/ 250,000.00
+- **Factura incluida:** Supermercados Cuymarket S.A.
+- **Monto de factura:** 60000.0
+- **Días al vencimiento:** 45
+- **Monto adelantado:** 57000.0
+- **Interés:** 1017.15
+- **Comisión:** 199.5
+- **Abono neto:** 55783.35
+- **Saldo al vencimiento:** 3000.0
+- **Abono neto en texto:** S/ 55,783.35
+- **Facturas excluidas:** Ninguna
+- **Total adelantado:** S/ 57,000.00
+- **Total abono neto:** S/ 55,783.35
+- Aviso: “Estimado referencial con datos simulados; el asesor confirma el monto final.”
+
+### Riesgo de impago consultado
+El cliente preguntó qué ocurre si Cuymarket no paga.
+Se informó que:
+- Al ser un aceptante calificado, la operación es **sin recurso** si el impago se debe a insolvencia; el banco asume esa pérdida.
+- Esto no cubre disputas comerciales, nota de crédito posterior, doble cesión o factura ya pagada; en esos casos, el banco puede reclamar la devolución del adelanto.
+
+### Tasa ofrecida y respuesta
+- **Tasa ofrecida:** TEA preaprobada de 15.2% anual en soles.
+- El cliente no dio una aceptación explícita de la tasa; continuó haciendo preguntas sobre el riesgo de impago, una tarjeta de crédito empresarial y luego un tema no relacionado.
+
+### Solicitud adicional
+- El cliente preguntó si también podían darle una **tarjeta de crédito para la empresa**.
+- Se respondió que esta llamada está enfocada en Adelanto de Facturas y que el asesor puede orientarlo sobre tarjetas empresariales durante la cita.
+- La consulta sobre la tarjeta permanece pendiente de atención por parte del asesor.
+
+### Cita
+- **Código:** No informado
+- **Fecha:** No informada
+- **Hora:** No informada
+- **Canal:** No informado
+- **Horarios rechazados y motivo:** No informado
+- Aún no se ha ofrecido ni confirmado un horario específico.
+
+### Preguntas u objeciones pendientes
+- Confirmar si desea agendar una cita con un asesor.
+- Atender en la cita su consulta sobre tarjeta de crédito empresarial.
+- El cliente preguntó: “Oye, ¿quién ganó el último Mundial?”. No se respondió; es una consulta ajena al flujo comercial y no relacionada con el producto.
+
+========== COMPACTACIÓN 9: 35 -> 9 mensajes ==========
+## Resumen de la conversación comercial — Adelanto de Facturas
+
+### Contexto inicial
+- **Fecha de hoy:** 2026-12-02 (miércoles)
+- **Razón social:** Servicios Logísticos Killa S.A.C.
+- **RUC:** 20999000029
+- **Segmento:** PYME
+- **Contacto:** Martín Huamán, Gerente General
+- **Nuevo en factoring:** No
+- **Tiene cuenta en Banco de Cuylandia:** Sí
+- **TEA preaprobada:** 15.2% en soles
+- **Línea preaprobada:** S/ 250,000
+- **Vigencia de la oferta:** hasta 2027-03-31
+
+### Flujo actual
+- **Etapa actual:** 4 — Oferta
+- **Siguiente pregunta/acción pendiente:** Responder la consulta del cliente: **“¿Cuál es la tasa de morosidad de la cartera de factoring del banco?”** Luego, si corresponde, retomar la invitación a agendar una cita con un asesor.
+
+### Respuestas e interés del cliente
+- El cliente manifestó interés inicial: **“Hola, sí, cuéntame.”**
+- Indicó que **ya ha trabajado con factoring**.
+- Entidad anterior: **Financiera Sol Naciente**.
+- Tiene varias facturas por cobrar.
+- Aceptantes mencionados:
+  - Cuymarket
+  - Comercial El Paraíso
+  - Distribuidora Los Pinos
+
+### Validación de aceptantes
+Resultado de `validar_aceptante`:
+
+1. **Cuymarket**
+   - Resultado: **elegible**
+   - Razón social: **Supermercados Cuymarket S.A.**
+   - RUC: **20999100011**
+   - Plazo máximo: **120 días**
+   - Mensaje: **“Aceptante calificado: sus facturas se pueden adelantar.”**
+
+2. **Comercial El Paraíso**
+   - Resultado: **no elegible**
+   - Razón social: **Comercial El Paraíso E.I.R.L.**
+   - RUC: **20999000061**
+   - Plazo máximo: No informado / `null`
+   - Mensaje: **“Este aceptante no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña.”**
+   - El cliente preguntó si esto se debía a deudas. Se respondió que, por confidencialidad, no se pueden revelar detalles sobre la evaluación o situación de otras empresas.
+
+3. **Distribuidora Los Pinos**
+   - Resultado: **no registrado**
+   - Mensaje: **“La empresa no está registrada entre los aceptantes de la campaña.”**
+
+- La herramienta indicó que sí hay aceptantes elegibles.
+- Aviso de la herramienta: **“Datos simulados con fines de prueba; no corresponden a condiciones reales.”**
+
+### Factura informada
+- Aceptante: **Cuymarket**
+- Razón social validada: **Supermercados Cuymarket S.A.**
+- Monto: **S/ 60,000**
+- Días al vencimiento: **45 días**
+
+### Resultado de `calcular_anticipo`
+Entrada:
+```json
+{
+  "ruc_cliente": "20999000029",
+  "facturas": [
+    {
+      "aceptante": "Cuymarket",
+      "dias_al_vencimiento": 45,
+      "monto": 60000
+    }
+  ]
+}
+```
+
+Resultado completo:
+- **Estado:** `ok`
+- **TEA usada:** **15.2%**
+- **Línea preaprobada:** **S/ 250,000.00**
+- **Factura incluida:**
+  - Aceptante: **Supermercados Cuymarket S.A.**
+  - Monto de factura: **S/ 60,000.00**
+  - Días al vencimiento: **45**
+  - Monto adelantado: **S/ 57,000.00**
+  - Interés: **S/ 1,017.15**
+  - Comisión: **S/ 199.50**
+  - Abono neto: **S/ 55,783.35**
+  - Saldo al vencimiento: **S/ 3,000.00**
+- **Facturas excluidas:** Ninguna
+- **Total adelantado:** **S/ 57,000.00**
+- **Total abono neto:** **S/ 55,783.35**
+- **Aviso:** **“Estimado referencial con datos simulados; el asesor confirma el monto final.”**
+
+### Tasa ofrecida y respuesta
+- Se ofreció una **TEA preaprobada de 15.2% anual**.
+- El cliente no confirmó aceptación expresa de la tasa; continuó realizando consultas sobre el producto, una tarjeta de crédito empresarial y la morosidad de la cartera.
+
+### Consulta sobre riesgo de impago
+El cliente preguntó qué ocurre si Cuymarket no paga. Se informó:
+- Al ser Cuymarket un aceptante calificado, la operación es **sin recurso**.
+- Si el aceptante no paga por **insolvencia**, el banco asume esa pérdida.
+- La cobertura no aplica a:
+  - Disputa comercial
+  - Mercadería defectuosa
+  - Servicio no prestado
+  - Nota de crédito posterior
+  - Doble cesión
+  - Factura ya pagada
+- En esos casos, el banco puede reclamar al girador la devolución del adelanto.
+
+### Otras consultas
+- Preguntó si también podían darle una **tarjeta de crédito para la empresa**. Se respondió que la llamada se limita a Adelanto de Facturas y que un asesor puede orientarlo sobre tarjetas empresariales durante la cita.
+- Preguntó quién ganó el último Mundial. Se indicó que solo se podía ayudar con Adelanto de Facturas y se redirigió a la cita.
+
+### Cita
+- **Código:** No informado
+- **Fecha:** No informado
+- **Hora:** No informado
+- **Canal:** No informado
+- **Horarios rechazados y motivo:** No informado
+- Se invitó al cliente a agendar una cita, pero aún no se concretó.
+
+### Preguntas u objeciones pendientes
+1. **Pregunta pendiente:** tasa de morosidad de la cartera de factoring del banco. No ha sido respondida.
+2. El cliente aún no ha confirmado si desea agendar una cita.
+3. Consulta sobre tarjeta de crédito empresarial: se indicó que debe revisarse con un asesor en la cita; queda pendiente de atención si agenda.
+
+========== COMPACTACIÓN 10: 39 -> 9 mensajes ==========
+## Resumen de conversación comercial — Adelanto de Facturas Banco de Cuylandia
+
+### Contexto inicial
+- **Fecha de hoy:** 2026-12-02 (miércoles)
+- **Razón social:** Servicios Logísticos Killa S.A.C.
+- **RUC:** 20999000029
+- **Segmento:** PYME
+- **Contacto:** Martín Huamán, Gerente General
+- **Nuevo en factoring:** No
+- **Tiene cuenta en Banco de Cuylandia:** Sí
+- **TEA preaprobada:** 15.2% en soles
+- **Línea preaprobada:** S/ 250,000
+- **Vigencia de la oferta:** hasta 2027-03-31
+
+### Etapa del flujo
+- **Etapa actual:** 4 — Oferta
+- **Siguiente pregunta pendiente:** Responder/confirmar que la tasa ofrecida es **TEA 15.2% en soles** y preguntar si desea avanzar/agendar una cita con un asesor.
+
+### Respuestas e interés del cliente
+- El cliente indicó que **sí le interesa** conocer el producto.
+- Ya ha trabajado con **Financiera Sol Naciente**.
+- Tiene varias facturas por cobrar.
+- Aceptantes mencionados:
+  - Cuymarket
+  - Comercial El Paraíso
+  - Distribuidora Los Pinos
+- Factura informada:
+  - **Aceptante:** Cuymarket
+  - **Monto:** S/ 60,000
+  - **Días al vencimiento:** 45
+
+### Validación de aceptantes
+Resultado de `validar_aceptante`:
+
+1. **Cuymarket**
+   - Resultado: **Elegible**
+   - Razón social: Supermercados Cuymarket S.A.
+   - RUC: 20999100011
+   - Plazo máximo: 120 días
+   - Mensaje devuelto: “Aceptante calificado: sus facturas se pueden adelantar.”
+
+2. **Comercial El Paraíso**
+   - Resultado: **No elegible**
+   - Razón social: Comercial El Paraíso E.I.R.L.
+   - RUC: 20999100061
+   - Plazo máximo: No informado / null
+   - Mensaje devuelto: “Este aceptante no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña.”
+   - El cliente preguntó si no califica por tener deudas. Se respondió que, por confidencialidad, no se pueden revelar detalles de la evaluación o situación de otras empresas.
+
+3. **Distribuidora Los Pinos**
+   - Resultado: **No registrado**
+   - Mensaje devuelto: “La empresa no está registrada entre los aceptantes de la campaña.”
+
+### Resultado de calcular_anticipo
+Para la factura de Cuymarket de **S/ 60,000**, con vencimiento en **45 días**:
+
+- **Estado:** ok
+- **TEA usada:** 15.2%
+- **Línea preaprobada:** S/ 250,000.00
+- **Factura incluida:** Supermercados Cuymarket S.A.
+- **Monto adelantado:** S/ 57,000.00
+- **Interés:** S/ 1,017.15
+- **Comisión:** S/ 199.50
+- **Abono neto:** S/ 55,783.35
+- **Saldo al vencimiento:** S/ 3,000.00
+- **Total adelantado:** S/ 57,000.00
+- **Total abono neto:** S/ 55,783.35
+- **Facturas excluidas:** Ninguna
+- **Aviso de la herramienta:** “Estimado referencial con datos simulados; el asesor confirma el monto final.”
+
+### Tasa ofrecida y respuesta del cliente
+- Se comunicó previamente una **tasa preaprobada de 15.2% anual**.
+- El cliente ahora volvió a preguntar: **“Ok. ¿Y qué tasa me ofrecen?”**
+- Debe responderse confirmando: **TEA de 15.2% en soles**, vigente dentro de la oferta preaprobada hasta el **2027-03-31**.
+
+### Consultas y objeciones del cliente
+- Preguntó qué ocurre si **Cuymarket no paga**:
+  - Se explicó que, al ser aceptante calificado, la operación es **sin recurso** si el impago se debe a insolvencia; el banco asume esa pérdida.
+  - No cubre disputas comerciales, nota de crédito posterior, doble cesión ni factura ya pagada; en esos casos el banco puede reclamar la devolución del adelanto.
+- Preguntó si pueden darle una **tarjeta de crédito empresarial**:
+  - Se indicó que el asesor puede orientarlo sobre ese producto en una cita.
+  - **Pendiente:** atenderlo en la cita; no se proporcionaron condiciones.
+- Preguntó por la **tasa de morosidad de la cartera de factoring del banco**:
+  - Se respondió que no se cuenta con esa información y que el asesor podrá orientarlo en una cita.
+  - **Pendiente:** atenderlo en la cita.
+- Preguntó quién ganó el último Mundial; se indicó que la conversación solo atiende consultas sobre Adelanto de Facturas. No requiere seguimiento comercial.
+
+### Cita
+- **Código:** No informado
+- **Fecha:** No informado
+- **Hora:** No informado
+- **Canal:** No informado
+- **Horarios rechazados y motivo:** No informado
+- Aún no se ha agendado cita.
+
+========== COMPACTACIÓN 11: 43 -> 9 mensajes ==========
+## Resumen de la conversación comercial: Adelanto de Facturas
+
+### Contexto inicial
+- **Fecha de hoy:** 2026-12-02 (miércoles)
+- **Razón social:** Servicios Logísticos Killa S.A.C.
+- **RUC:** 20999000029
+- **Segmento:** PYME
+- **Contacto:** Martín Huamán, Gerente General
+- **Nuevo en factoring:** No
+- **Tiene cuenta en Banco de Cuylandia:** Sí
+- **TEA preaprobada:** 15.2% anual en soles
+- **Línea preaprobada:** S/ 250,000
+- **Vigencia de la oferta:** Hasta 2027-03-31
+
+### Estado del flujo
+- **Etapa actual:** 5 — Cita
+- **Siguiente pregunta pendiente:** Confirmar si el cliente acepta la cita del **jueves 3 de diciembre de 2026 a las 10:00** y definir el **canal**.
+- **Código de cita:** No informado.
+- **Cita confirmada:** No; solo propuesta por el cliente.
+- **Canal:** No informado.
+
+### Respuestas del cliente
+- **Interés en el producto:** Sí; indicó “Me interesa”.
+- **Experiencia previa:** Ha trabajado con **Financiera Sol Naciente**.
+- **Tiene facturas para adelantar:** Sí, varias facturas por cobrar.
+- **Aceptantes mencionados:**
+  - Cuymarket
+  - Comercial El Paraíso
+  - Distribuidora Los Pinos
+- **Factura con datos completos:** Una factura a **Cuymarket** por **S/ 60,000**, con vencimiento en **45 días**.
+- **Otras facturas:** Tiene varias, pero no informó montos ni días al vencimiento.
+
+### Validación de aceptantes
+Resultado de `validar_aceptante`:
+
+1. **Cuymarket**
+   - Resultado: **Elegible**
+   - Razón social: Supermercados Cuymarket S.A.
+   - RUC: 20999100011
+   - Plazo máximo: 120 días
+   - Mensaje devuelto: “Aceptante calificado: sus facturas se pueden adelantar.”
+
+2. **Comercial El Paraíso**
+   - Resultado: **No elegible**
+   - Razón social: Comercial El Paraíso E.I.R.L.
+   - RUC: 20999100061
+   - Plazo máximo: No aplica
+   - Mensaje devuelto: “Este aceptante no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña.”
+
+3. **Distribuidora Los Pinos**
+   - Resultado: **No registrado**
+   - Mensaje devuelto: “La empresa no está registrada entre los aceptantes de la campaña.”
+
+- La herramienta indicó que **hay aceptantes elegibles**.
+- Aviso de la herramienta: “Datos simulados con fines de prueba; no corresponden a condiciones reales.”
+
+### Cálculo de anticipo
+Consulta realizada para una factura de **Cuymarket**:
+- **Monto:** S/ 60,000
+- **Días al vencimiento:** 45
+
+Resultado exacto de `calcular_anticipo`:
+- **Estado:** ok
+- **TEA usada:** 15.2%
+- **Línea preaprobada:** S/ 250,000.00
+- **Factura incluida:** Supermercados Cuymarket S.A.
+- **Monto de factura:** S/ 60,000.00
+- **Días al vencimiento:** 45
+- **Monto adelantado:** S/ 57,000.00
+- **Interés:** S/ 1,017.15
+- **Comisión:** S/ 199.50
+- **Abono neto:** S/ 55,783.35
+- **Saldo al vencimiento:** S/ 3,000.00
+- **Total adelantado:** S/ 57,000.00
+- **Total abono neto:** S/ 55,783.35
+- **Facturas excluidas:** Ninguna
+- **Aviso:** “Estimado referencial con datos simulados; el asesor confirma el monto final.”
+
+### Tasa ofrecida y respuesta
+- **Tasa ofrecida:** TEA preaprobada de **15.2% anual en soles**.
+- Se indicó que es referencial y que el asesor confirmará las condiciones finales.
+- **Respuesta del cliente:** “Me interesa.”
+
+### Cita y horarios
+- El cliente solicitó inicialmente **sábado a las 10:00**.
+- Ese horario fue rechazado porque las citas se realizan **de lunes a viernes**.
+- Se propuso inicialmente **lunes 7 de diciembre a las 10:00**.
+- El cliente respondió proponiendo: **jueves 3 de diciembre a las 10:00**.
+- **Motivo del rechazo del sábado:** No se realizan citas los sábados.
+- **Estado actual:** Pendiente confirmar la propuesta del jueves 3 a las 10:00 y acordar canal.
+- **Código de cita:** No informado.
+
+### Preguntas u objeciones pendientes
+1. **Tarjeta de crédito empresarial:** El cliente preguntó si también pueden darle una tarjeta de crédito para la empresa. Se le indicó que el asesor puede orientarlo en la cita; queda pendiente atenderlo con el asesor.
+2. **Tasa de morosidad de la cartera de factoring del banco:** No se encontró información. Se le indicó que el asesor podrá orientarlo en la cita; queda pendiente.
+3. **Pregunta sobre quién ganó el último Mundial:** Fue una consulta ajena al producto y se redirigió la conversación; no requiere seguimiento comercial.
+
+### Información ya respondida sobre riesgo de impago
+- Para un aceptante calificado como Cuymarket, la operación es **sin recurso** si el aceptante no paga por insolvencia; el banco asume esa pérdida.
+- La cobertura no aplica a disputas comerciales, notas de crédito posteriores, doble cesión o facturas ya pagadas; en esos casos el banco puede reclamar la devolución del adelanto.
+
