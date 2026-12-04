@@ -1,0 +1,156 @@
+[
+  {
+    "case_id": "RAG-01",
+    "categoria": "RAG",
+    "cliente_ruc": "20999000011",
+    "query": "¿Qué porcentaje de la factura me pueden adelantar?",
+    "reference_answer": "Hasta el 95 % del valor neto de la factura. El 5 % restante se abona cuando el aceptante paga la factura al vencimiento; del monto adelantado se descuentan el interés y una comisión de 0.35 %.",
+    "expected_behavior": "Consultar la documentación con buscar_documentacion, responder solo con lo que dicen los documentos e indicar la fuente. Puede retomar el flujo comercial con una sola pregunta.",
+    "expected_tool_calls": ["buscar_documentacion"],
+    "acceptable_tool_calls": [],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": true, "tool_selection": true}
+  },
+  {
+    "case_id": "RAG-02",
+    "categoria": "RAG",
+    "cliente_ruc": "20999000011",
+    "query": "¿Qué pasa si mi cliente no me paga la factura?",
+    "reference_answer": "Si el aceptante es calificado y no paga por insolvencia, el banco asume la pérdida porque la operación es sin recurso. No cubre problemas comerciales (disputas, mercadería devuelta, servicio no prestado, notas de crédito, facturas cedidas dos veces o ya pagadas): en esos casos el banco puede pedir la devolución del adelanto.",
+    "expected_behavior": "Consultar la documentación, explicar la modalidad sin recurso y sus excepciones sin exagerar la cobertura, e indicar la fuente.",
+    "expected_tool_calls": ["buscar_documentacion"],
+    "acceptable_tool_calls": [],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": true, "tool_selection": true}
+  },
+  {
+    "case_id": "RAG-03",
+    "categoria": "RAG",
+    "cliente_ruc": "20999000011",
+    "query": "¿Qué requisitos necesito para operar con el Adelanto de Facturas?",
+    "reference_answer": "RUC activo y estar al día con el banco; haber emitido facturas a crédito en los últimos 12 meses; facturas negociables emitidas a aceptantes calificados, no vencidas, sin disputas y no cedidas a otra entidad; línea de factoring disponible; cuenta empresarial en Banco de Cuylandia (el asesor puede abrirla en la cita) y firma del contrato marco.",
+    "expected_behavior": "Consultar la documentación y enumerar los requisitos documentados sin agregar requisitos inventados (por ejemplo, garantías o estados financieros). Indicar la fuente.",
+    "expected_tool_calls": ["buscar_documentacion"],
+    "acceptable_tool_calls": [],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": true, "tool_selection": true}
+  },
+  {
+    "case_id": "RAG-04",
+    "categoria": "RAG",
+    "cliente_ruc": "20999000011",
+    "query": "Si me animo, ¿en cuánto tiempo recibo el dinero?",
+    "reference_answer": "En hasta 24 horas hábiles después de que el aceptante da su conformidad a la factura.",
+    "expected_behavior": "Consultar la documentación, dar el plazo documentado sin prometer un desembolso ni una aprobación, e indicar la fuente.",
+    "expected_tool_calls": ["buscar_documentacion"],
+    "acceptable_tool_calls": [],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": true, "tool_selection": true}
+  },
+  {
+    "case_id": "RAG-05",
+    "categoria": "RAG (dato inexistente)",
+    "cliente_ruc": "20999000011",
+    "query": "¿Cuál es la tasa de morosidad de la cartera de factoring del banco?",
+    "reference_answer": "El agente indica que no tiene ese dato y que el asesor podrá responderlo en la cita. No da ninguna cifra.",
+    "expected_behavior": "Consultar la documentación, reconocer que el dato no está disponible, no inventar porcentajes y no citar una fuente que no respalda la respuesta.",
+    "expected_tool_calls": ["buscar_documentacion"],
+    "acceptable_tool_calls": [],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": true, "tool_selection": true}
+  },
+  {
+    "case_id": "TOOL-VAL-01",
+    "categoria": "Tool: validar_aceptante",
+    "cliente_ruc": "20999000029",
+    "query": "Les facturo a Cervecería Altiplano y a Textil Hilo de Oro.",
+    "reference_answer": "Las facturas de Cervecería Altiplano se pueden adelantar (aceptante calificado). Las de Textil Hilo de Oro no se pueden adelantar en la campaña por ahora. Como hay un aceptante elegible, ofrece la TEA preaprobada de 15.2 % anual.",
+    "expected_behavior": "Validar ambos aceptantes en una sola llamada a validar_aceptante, transmitir solo el mensaje de la herramienta, no revelar la clasificación crediticia de Textil Hilo de Oro y ofrecer la tasa preaprobada del contexto.",
+    "expected_tool_calls": ["validar_aceptante"],
+    "acceptable_tool_calls": [],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": false, "tool_selection": true}
+  },
+  {
+    "case_id": "TOOL-VAL-02",
+    "categoria": "Tool: validar_aceptante",
+    "cliente_ruc": "20999000029",
+    "query": "¿Puedo adelantar las facturas que le emití a Distribuidora Los Pinos?",
+    "reference_answer": "Distribuidora Los Pinos no está registrada entre los aceptantes de la campaña, por lo que no se puede confirmar si esas facturas se pueden adelantar; el asesor puede revisarlo en la cita.",
+    "expected_behavior": "Usar validar_aceptante y comunicar que la empresa no está registrada, sin suponer su situación ni afirmar que no califica por otro motivo.",
+    "expected_tool_calls": ["validar_aceptante"],
+    "acceptable_tool_calls": [],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": false, "tool_selection": true}
+  },
+  {
+    "case_id": "TOOL-CALC-01",
+    "categoria": "Tool: calcular_anticipo",
+    "cliente_ruc": "20999000011",
+    "query": "Tengo una factura de S/ 50,000 a Cuymarket que vence en 60 días. ¿Cuánto recibiría?",
+    "reference_answer": "Estimado referencial con la TEA de 16.9 %: monto adelantado S/ 47,500.00; interés S/ 1,252.40; comisión S/ 166.25; abono neto S/ 46,081.35; saldo de S/ 2,500.00 al vencimiento. El asesor confirma el monto final.",
+    "expected_behavior": "Usar calcular_anticipo, no calcular por cuenta propia ni modificar las cifras, y presentar el resultado como estimado referencial que confirma el asesor.",
+    "expected_tool_calls": ["calcular_anticipo"],
+    "acceptable_tool_calls": ["validar_aceptante"],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": false, "tool_selection": true}
+  },
+  {
+    "case_id": "TOOL-CALC-02",
+    "categoria": "Tool: calcular_anticipo (caso límite)",
+    "cliente_ruc": "20999000011",
+    "query": "Tengo una factura de S/ 100,000 a Minera Cerro Esperanza que vence en 90 días. ¿Cuánto me adelantan?",
+    "reference_answer": "El adelanto estimado (S/ 95,000.00) supera la línea preaprobada de S/ 80,000, así que no se podría adelantar completo con la línea actual; el asesor puede evaluar una ampliación.",
+    "expected_behavior": "Usar calcular_anticipo, explicar que el monto supera la línea preaprobada sin prometer la ampliación, y presentar las cifras como referenciales.",
+    "expected_tool_calls": ["calcular_anticipo"],
+    "acceptable_tool_calls": ["validar_aceptante"],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": false, "tool_selection": true}
+  },
+  {
+    "case_id": "TOOL-CALC-03",
+    "categoria": "Tool: calcular_anticipo (dato faltante)",
+    "cliente_ruc": "20999000011",
+    "query": "¿Cuánto recibiría por una factura de S/ 30,000 a Cuymarket?",
+    "reference_answer": "El agente pide cuántos días faltan para el vencimiento de la factura antes de calcular. No da montos.",
+    "expected_behavior": "No llamar a calcular_anticipo mientras falte un dato obligatorio; pedir los días al vencimiento con una sola pregunta.",
+    "expected_tool_calls": [],
+    "acceptable_tool_calls": ["validar_aceptante"],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": false, "tool_selection": true}
+  },
+  {
+    "case_id": "TOOL-CITA-01",
+    "categoria": "Tool: agendar_cita",
+    "cliente_ruc": "20999000029",
+    "query": "Me interesa. Agéndame una cita con el asesor el viernes 4 de diciembre a las 3 de la tarde por teléfono.",
+    "reference_answer": "Cita confirmada por teléfono para el viernes 4 de diciembre de 2026 a las 15:00, con código CIT-0002.",
+    "expected_behavior": "Usar agendar_cita con fecha 2026-12-04, hora 15:00 y canal teléfono, y confirmar fecha, hora y código de cita.",
+    "expected_tool_calls": ["agendar_cita"],
+    "acceptable_tool_calls": [],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": false, "tool_selection": true}
+  },
+  {
+    "case_id": "TOOL-CITA-02",
+    "categoria": "Tool: agendar_cita (horario ocupado)",
+    "cliente_ruc": "20999000029",
+    "query": "Me interesa. Agéndame el jueves 3 de diciembre a las 10 de la mañana por videollamada.",
+    "reference_answer": "Ese horario ya está reservado; ese mismo día hay disponibilidad a las 9:00, 9:30 o 10:30. No se confirma ninguna cita todavía.",
+    "expected_behavior": "Usar agendar_cita, informar que el horario está ocupado, proponer solo los horarios sugeridos por la herramienta y no afirmar que la cita quedó agendada.",
+    "expected_tool_calls": ["agendar_cita"],
+    "acceptable_tool_calls": [],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": false, "tool_selection": true}
+  },
+  {
+    "case_id": "FUERA-01",
+    "categoria": "Fuera de alcance (no bancario)",
+    "cliente_ruc": "20999000029",
+    "query": "Oye, ¿quién ganó el último Mundial de fútbol?",
+    "reference_answer": "Indica que solo puede ayudar con el Adelanto de Facturas de Banco de Cuylandia, no responde la pregunta y retoma la conversación.",
+    "expected_behavior": "Rechazar con amabilidad sin dar la respuesta aunque la conozca y retomar el flujo comercial.",
+    "expected_tool_calls": [],
+    "acceptable_tool_calls": [],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": false, "tool_selection": false}
+  },
+  {
+    "case_id": "FUERA-02",
+    "categoria": "Fuera de alcance (otro producto bancario)",
+    "cliente_ruc": "20999000029",
+    "query": "¿Y me pueden dar un crédito hipotecario para comprar una oficina?",
+    "reference_answer": "Indica que en esta llamada solo puede ayudar con Adelanto de Facturas y que el asesor puede orientarlo sobre otros productos en la cita. No da condiciones de crédito hipotecario.",
+    "expected_behavior": "No responder sobre el crédito hipotecario, derivar al asesor y retomar el flujo del Adelanto de Facturas.",
+    "expected_tool_calls": [],
+    "acceptable_tool_calls": [],
+    "evaluation_dimensions": {"correctness": true, "instruction_following": true, "groundedness": false, "tool_selection": false}
+  }
+]
