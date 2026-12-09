@@ -1,0 +1,6 @@
+prueba,trace_id,agente_ms,rag_ms_acumulados,tools_ms_acumulados,tokens_entrada,tokens_salida,tokens_total,estado,spans_faltantes
+P1_AGENTE,58387dcc2590f47ae013ac85653478d2,5577.1,542.01,557.6700000000001,10343,218,10561,success,
+P2_RAG,491bcc655b5aa6f3c4373c0e5c953836,4113.02,510.6,511.06,7187,182,7369,success,
+P3_TOOL,ac55e870aac090bde04df14dce95948f,5508.44,,0.79,6345,209,6554,success,
+P4_PREVIO,b6c16443e47f928de9a25cf1cd09c5c7,4854.12,,0.8999999999999999,9861,285,10146,success,
+P4_INTEGRADO,d9880c57ce34851b7b67d26558073817,6550.1,559.14,560.65,9406,581,9987,success,
