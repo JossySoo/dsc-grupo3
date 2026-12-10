@@ -1,0 +1,484 @@
+[
+  {
+    "prueba": "P1_AGENTE",
+    "pregunta": "¿Cuánto recibiría por una factura de S/ 30,000 a Cuymarket?",
+    "respuesta": "Supermercados Cuymarket S.A. es un aceptante calificado: sus facturas se pueden adelantar. Para calcular el estimado referencial de cuánto recibirías, ¿cuántos días faltan para el vencimiento de la factura?",
+    "trace_id": "58387dcc2590f47ae013ac85653478d2",
+    "spans_observados": [
+      "agent.execution",
+      "rag.retrieval",
+      "tool.buscar_documentacion",
+      "tool.validar_aceptante"
+    ],
+    "spans_esperados_faltantes": [],
+    "tool_calls": [
+      {
+        "tool": "buscar_documentacion",
+        "argumentos": {
+          "pregunta": "¿Qué información se necesita para calcular un estimado referencial del adelanto de una factura?",
+          "categoria": "producto",
+          "top_k": 1
+        },
+        "estado": "ok",
+        "resultado": {
+          "estado": "ok",
+          "fragmentos": [
+            {
+              "id": "cuylandia_producto_chunk_007",
+              "fuente": "adelanto_facturas_cuylandia.md",
+              "titulo": "Adelanto de Facturas – Banco de Cuylandia (documento de producto)",
+              "seccion": "Ejemplo numérico de un adelanto",
+              "categoria": "producto",
+              "distancia": 0.3237,
+              "texto": "Documento: Adelanto de Facturas – Banco de Cuylandia (documento de producto)\nSección: Ejemplo numérico de un adelanto\n\n## Ejemplo numérico de un adelanto\n\nUn negocio tiene una factura de S/ 50,000 emitida a un aceptante calificado, con vencimiento en 60 días. Su TEA preaprobada es 16.9 %.\n\n| Concepto | Cálculo | Resultado |\n| --- | --- | --- |\n| Monto adelantado | S/ 50,000 × 95 % | S/ 47,500.00 |\n| Interés | S/ 47,500 × ((1.169) ^ (60/360) − 1) | S/ 1,252.40 |\n| Comisión | S/ 47,500 × 0.35 % | S/ 166.25 |\n| Abono neto al girador | S/ 47,500 − S/ 1,252.40 − S/ 166.25 | S/ 46,081.35 |\n| Saldo pendiente al vencimiento | S/ 50,000 − S/ 47,500 | S/ 2,500.00 |\n\nEste ejemplo es referencial. El monto final lo confirma el asesor después de revisar las facturas reales y la conformidad del aceptante."
+            }
+          ]
+        }
+      },
+      {
+        "tool": "validar_aceptante",
+        "argumentos": {
+          "aceptantes": [
+            "Cuymarket"
+          ]
+        },
+        "estado": "ok",
+        "resultado": {
+          "estado": "ok",
+          "hay_elegibles": true,
+          "resultados": [
+            {
+              "consulta": "Cuymarket",
+              "resultado": "elegible",
+              "razon_social": "Supermercados Cuymarket S.A.",
+              "ruc": "20999100011",
+              "plazo_maximo_dias": 120,
+              "mensaje": "Aceptante calificado: sus facturas se pueden adelantar."
+            }
+          ],
+          "aviso": "Datos simulados con fines de prueba; no corresponden a condiciones reales."
+        }
+      }
+    ],
+    "compactacion": [
+      {
+        "antes": 1,
+        "despues": 1,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 3,
+        "despues": 3,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 5,
+        "despues": 5,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 7,
+        "despues": 7,
+        "compactacion": false,
+        "resumen": ""
+      }
+    ],
+    "captura_azure": null
+  },
+  {
+    "prueba": "P2_RAG",
+    "pregunta": "¿Qué porcentaje de la factura me pueden adelantar?",
+    "respuesta": "Se puede adelantar hasta el **95 % del valor neto de la factura**. El 5 % restante no se pierde: se abona cuando el aceptante paga la factura al vencimiento. Sobre el adelanto se descuentan los intereses y una comisión de 0.35%; el monto final lo confirma el asesor.\n\nFuente: Adelanto de Facturas – Banco de Cuylandia (documento de producto)\n\n¿Te interesaría conocer más sobre la campaña?",
+    "trace_id": "491bcc655b5aa6f3c4373c0e5c953836",
+    "spans_observados": [
+      "agent.execution",
+      "rag.retrieval",
+      "tool.buscar_documentacion"
+    ],
+    "spans_esperados_faltantes": [],
+    "tool_calls": [
+      {
+        "tool": "buscar_documentacion",
+        "argumentos": {
+          "pregunta": "¿Qué porcentaje del valor de la factura se puede adelantar? ¿Hay un porcentaje máximo o retención?",
+          "categoria": "producto",
+          "top_k": 3
+        },
+        "estado": "ok",
+        "resultado": {
+          "estado": "ok",
+          "fragmentos": [
+            {
+              "id": "cuylandia_producto_chunk_005",
+              "fuente": "adelanto_facturas_cuylandia.md",
+              "titulo": "Adelanto de Facturas – Banco de Cuylandia (documento de producto)",
+              "seccion": "Condiciones del producto",
+              "categoria": "producto",
+              "distancia": 0.3404,
+              "texto": "Documento: Adelanto de Facturas – Banco de Cuylandia (documento de producto)\nSección: Condiciones del producto\n\n## Condiciones del producto\n\n| Condición | Valor (ficticio) |\n| --- | --- |\n| Porcentaje de adelanto | Hasta 95 % del valor neto de la factura |\n| Moneda | Soles (S/) |\n| Monto mínimo por factura | S/ 2,000 |\n| Plazo de la factura al momento del adelanto | Entre 15 y 180 días hasta el vencimiento (algunos aceptantes tienen un plazo máximo menor) |\n| Tasa referencial | TEA de 14.5 % a 22.8 %, según la evaluación del cliente y el plazo |\n| Tasa en la campaña | Cada negocio de la campaña tiene una TEA preaprobada dentro de ese rango |\n| Comisión | 0.35 % flat sobre el monto desembolsado |\n| Tiempo de desembolso | Hasta 24 horas hábiles después de la conformidad del aceptante |\n| Garantías | No se solicitan garantías adicionales para facturas de aceptantes calificados |\n\nEl 5 % no adelantado no se pierde: se abona al girador cuando el aceptante paga la factura completa al vencimiento."
+            },
+            {
+              "id": "cuylandia_producto_chunk_007",
+              "fuente": "adelanto_facturas_cuylandia.md",
+              "titulo": "Adelanto de Facturas – Banco de Cuylandia (documento de producto)",
+              "seccion": "Ejemplo numérico de un adelanto",
+              "categoria": "producto",
+              "distancia": 0.3691,
+              "texto": "Documento: Adelanto de Facturas – Banco de Cuylandia (documento de producto)\nSección: Ejemplo numérico de un adelanto\n\n## Ejemplo numérico de un adelanto\n\nUn negocio tiene una factura de S/ 50,000 emitida a un aceptante calificado, con vencimiento en 60 días. Su TEA preaprobada es 16.9 %.\n\n| Concepto | Cálculo | Resultado |\n| --- | --- | --- |\n| Monto adelantado | S/ 50,000 × 95 % | S/ 47,500.00 |\n| Interés | S/ 47,500 × ((1.169) ^ (60/360) − 1) | S/ 1,252.40 |\n| Comisión | S/ 47,500 × 0.35 % | S/ 166.25 |\n| Abono neto al girador | S/ 47,500 − S/ 1,252.40 − S/ 166.25 | S/ 46,081.35 |\n| Saldo pendiente al vencimiento | S/ 50,000 − S/ 47,500 | S/ 2,500.00 |\n\nEste ejemplo es referencial. El monto final lo confirma el asesor después de revisar las facturas reales y la conformidad del aceptante."
+            },
+            {
+              "id": "cuylandia_producto_chunk_006",
+              "fuente": "adelanto_facturas_cuylandia.md",
+              "titulo": "Adelanto de Facturas – Banco de Cuylandia (documento de producto)",
+              "seccion": "Cómo se calcula el adelanto",
+              "categoria": "producto",
+              "distancia": 0.3939,
+              "texto": "Documento: Adelanto de Facturas – Banco de Cuylandia (documento de producto)\nSección: Cómo se calcula el adelanto\n\n## Cómo se calcula el adelanto\n\nEl interés y la comisión se descuentan al momento del desembolso. El interés se calcula sobre el monto adelantado, por los días que faltan para el vencimiento, usando la TEA del cliente:\n\n- Monto adelantado = valor neto de la factura × 95 %\n- Interés = monto adelantado × ((1 + TEA) ^ (días / 360) − 1)\n- Comisión = monto adelantado × 0.35 %\n- Abono neto al girador = monto adelantado − interés − comisión\n- Saldo pendiente = valor neto de la factura − monto adelantado (se abona al vencimiento)"
+            }
+          ]
+        }
+      }
+    ],
+    "compactacion": [
+      {
+        "antes": 1,
+        "despues": 1,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 3,
+        "despues": 3,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 5,
+        "despues": 5,
+        "compactacion": false,
+        "resumen": ""
+      }
+    ],
+    "captura_azure": null
+  },
+  {
+    "prueba": "P3_TOOL",
+    "pregunta": "Les facturo a Cervecería Altiplano y a Textil Hilo de Oro.",
+    "respuesta": "Cervecería Altiplano S.A. es un aceptante calificado: sus facturas se pueden adelantar. Textil Hilo de Oro S.A. no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña. Puedes adelantar las facturas elegibles con una tasa preaprobada de 15.2% anual en soles. ¿Te interesa continuar?",
+    "trace_id": "ac55e870aac090bde04df14dce95948f",
+    "spans_observados": [
+      "agent.execution",
+      "tool.validar_aceptante"
+    ],
+    "spans_esperados_faltantes": [],
+    "tool_calls": [
+      {
+        "tool": "validar_aceptante",
+        "argumentos": {
+          "aceptantes": [
+            "Cervecería Altiplano",
+            "Textil Hilo de Oro"
+          ]
+        },
+        "estado": "ok",
+        "resultado": {
+          "estado": "ok",
+          "hay_elegibles": true,
+          "resultados": [
+            {
+              "consulta": "Cervecería Altiplano",
+              "resultado": "elegible",
+              "razon_social": "Cervecería Altiplano S.A.",
+              "ruc": "20999100037",
+              "plazo_maximo_dias": 90,
+              "mensaje": "Aceptante calificado: sus facturas se pueden adelantar."
+            },
+            {
+              "consulta": "Textil Hilo de Oro",
+              "resultado": "no_elegible",
+              "razon_social": "Textil Hilo de Oro S.A.",
+              "ruc": "20999100087",
+              "plazo_maximo_dias": null,
+              "mensaje": "Este aceptante no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña."
+            }
+          ],
+          "aviso": "Datos simulados con fines de prueba; no corresponden a condiciones reales."
+        }
+      }
+    ],
+    "compactacion": [
+      {
+        "antes": 1,
+        "despues": 1,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 3,
+        "despues": 3,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 5,
+        "despues": 5,
+        "compactacion": false,
+        "resumen": ""
+      }
+    ],
+    "captura_azure": null
+  },
+  {
+    "prueba": "P4_PREVIO",
+    "pregunta": "Tengo una factura de S/ 50,000 a Cuymarket que vence en 60 días. ¿Cuánto recibiría?",
+    "respuesta": "La factura de **S/ 50,000 a Supermercados Cuymarket S.A.** es elegible para adelanto. El estimado referencial indica:\n\n- Monto adelantado: **S/ 47,500.00**\n- Interés: **S/ 1,252.40**\n- Comisión: **S/ 166.25**\n- **Abono neto estimado: S/ 46,081.35**\n\nEs un cálculo simulado y referencial, sujeto a confirmación del asesor. ¿Te interesa adelantarla con nuestra tasa preaprobada de **16.9% anual**?",
+    "trace_id": "b6c16443e47f928de9a25cf1cd09c5c7",
+    "spans_observados": [
+      "agent.execution",
+      "tool.calcular_anticipo",
+      "tool.validar_aceptante"
+    ],
+    "spans_esperados_faltantes": [],
+    "tool_calls": [
+      {
+        "tool": "validar_aceptante",
+        "argumentos": {
+          "aceptantes": [
+            "Cuymarket"
+          ]
+        },
+        "estado": "ok",
+        "resultado": {
+          "estado": "ok",
+          "hay_elegibles": true,
+          "resultados": [
+            {
+              "consulta": "Cuymarket",
+              "resultado": "elegible",
+              "razon_social": "Supermercados Cuymarket S.A.",
+              "ruc": "20999100011",
+              "plazo_maximo_dias": 120,
+              "mensaje": "Aceptante calificado: sus facturas se pueden adelantar."
+            }
+          ],
+          "aviso": "Datos simulados con fines de prueba; no corresponden a condiciones reales."
+        }
+      },
+      {
+        "tool": "calcular_anticipo",
+        "argumentos": {
+          "ruc_cliente": "20999000011",
+          "facturas": [
+            {
+              "aceptante": "Cuymarket",
+              "monto": 50000.0,
+              "dias_al_vencimiento": 60
+            }
+          ]
+        },
+        "estado": "ok",
+        "resultado": {
+          "estado": "ok",
+          "tea_usada": "16.9%",
+          "linea_preaprobada": "S/ 80,000.00",
+          "facturas_incluidas": [
+            {
+              "aceptante": "Supermercados Cuymarket S.A.",
+              "monto_factura": 50000.0,
+              "dias_al_vencimiento": 60,
+              "monto_adelantado": 47500.0,
+              "interes": 1252.4,
+              "comision": 166.25,
+              "abono_neto": 46081.35,
+              "saldo_al_vencimiento": 2500.0,
+              "abono_neto_texto": "S/ 46,081.35"
+            }
+          ],
+          "facturas_excluidas": [],
+          "total_adelantado": "S/ 47,500.00",
+          "total_abono_neto": "S/ 46,081.35",
+          "aviso": "Estimado referencial con datos simulados; el asesor confirma el monto final."
+        }
+      }
+    ],
+    "compactacion": [
+      {
+        "antes": 1,
+        "despues": 1,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 3,
+        "despues": 3,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 5,
+        "despues": 5,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 7,
+        "despues": 7,
+        "compactacion": false,
+        "resumen": ""
+      }
+    ],
+    "captura_azure": null
+  },
+  {
+    "prueba": "P4_INTEGRADO",
+    "pregunta": "Sobre las mismas facturas de mi consulta anterior, consulta la documentación del producto para explicar los costes y requisitos, y vuelve a calcular el anticipo con los mismos datos. Si falta algún dato, pídemelo antes de calcular.",
+    "respuesta": "Para el Adelanto de Facturas:\n\n- Se puede adelantar hasta el **95% del valor neto** de la factura.\n- La factura debe ser de **S/ 2,000 como mínimo** y tener entre **15 y 180 días** hasta su vencimiento, aunque algunos aceptantes pueden tener un plazo menor.\n- Los costos son **intereses calculados según la TEA y los días restantes**, más una **comisión de 0.35% flat sobre el monto adelantado**. No se solicitan garantías adicionales cuando el aceptante está calificado.\n- El 5% no adelantado se abona cuando el aceptante paga la factura al vencimiento.\n\nPara tus mismos datos —factura de **S/ 50,000**, a **60 días**, con TEA preaprobada de **16.9%**— el nuevo cálculo referencial es:\n\n- Monto adelantado: **S/ 47,500.00**\n- Interés: **S/ 1,252.40**\n- Comisión: **S/ 166.25**\n- Abono neto estimado: **S/ 46,081.35**\n- Saldo al vencimiento: **S/ 2,500.00**\n\nEl resultado es simulado y referencial; el asesor confirmará el monto final tras revisar la factura y la conformidad del aceptante.  \n**Fuente: Adelanto de Facturas – Banco de Cuylandia (documento de producto).**",
+    "trace_id": "d9880c57ce34851b7b67d26558073817",
+    "spans_observados": [
+      "agent.execution",
+      "rag.retrieval",
+      "tool.buscar_documentacion",
+      "tool.calcular_anticipo"
+    ],
+    "spans_esperados_faltantes": [],
+    "tool_calls": [
+      {
+        "tool": "calcular_anticipo",
+        "argumentos": {
+          "ruc_cliente": "20999000011",
+          "facturas": [
+            {
+              "aceptante": "Cuymarket",
+              "monto": 50000.0,
+              "dias_al_vencimiento": 60
+            }
+          ]
+        },
+        "estado": "ok",
+        "resultado": {
+          "estado": "ok",
+          "tea_usada": "16.9%",
+          "linea_preaprobada": "S/ 80,000.00",
+          "facturas_incluidas": [
+            {
+              "aceptante": "Supermercados Cuymarket S.A.",
+              "monto_factura": 50000.0,
+              "dias_al_vencimiento": 60,
+              "monto_adelantado": 47500.0,
+              "interes": 1252.4,
+              "comision": 166.25,
+              "abono_neto": 46081.35,
+              "saldo_al_vencimiento": 2500.0,
+              "abono_neto_texto": "S/ 46,081.35"
+            }
+          ],
+          "facturas_excluidas": [],
+          "total_adelantado": "S/ 47,500.00",
+          "total_abono_neto": "S/ 46,081.35",
+          "aviso": "Estimado referencial con datos simulados; el asesor confirma el monto final."
+        }
+      },
+      {
+        "tool": "buscar_documentacion",
+        "argumentos": {
+          "pregunta": "Explica los costos y requisitos del Adelanto de Facturas para una factura de S/ 50,000 a 60 días al vencimiento.",
+          "categoria": "producto",
+          "top_k": 5
+        },
+        "estado": "ok",
+        "resultado": {
+          "estado": "ok",
+          "fragmentos": [
+            {
+              "id": "cuylandia_producto_chunk_007",
+              "fuente": "adelanto_facturas_cuylandia.md",
+              "titulo": "Adelanto de Facturas – Banco de Cuylandia (documento de producto)",
+              "seccion": "Ejemplo numérico de un adelanto",
+              "categoria": "producto",
+              "distancia": 0.2565,
+              "texto": "Documento: Adelanto de Facturas – Banco de Cuylandia (documento de producto)\nSección: Ejemplo numérico de un adelanto\n\n## Ejemplo numérico de un adelanto\n\nUn negocio tiene una factura de S/ 50,000 emitida a un aceptante calificado, con vencimiento en 60 días. Su TEA preaprobada es 16.9 %.\n\n| Concepto | Cálculo | Resultado |\n| --- | --- | --- |\n| Monto adelantado | S/ 50,000 × 95 % | S/ 47,500.00 |\n| Interés | S/ 47,500 × ((1.169) ^ (60/360) − 1) | S/ 1,252.40 |\n| Comisión | S/ 47,500 × 0.35 % | S/ 166.25 |\n| Abono neto al girador | S/ 47,500 − S/ 1,252.40 − S/ 166.25 | S/ 46,081.35 |\n| Saldo pendiente al vencimiento | S/ 50,000 − S/ 47,500 | S/ 2,500.00 |\n\nEste ejemplo es referencial. El monto final lo confirma el asesor después de revisar las facturas reales y la conformidad del aceptante."
+            },
+            {
+              "id": "cuylandia_producto_chunk_005",
+              "fuente": "adelanto_facturas_cuylandia.md",
+              "titulo": "Adelanto de Facturas – Banco de Cuylandia (documento de producto)",
+              "seccion": "Condiciones del producto",
+              "categoria": "producto",
+              "distancia": 0.2974,
+              "texto": "Documento: Adelanto de Facturas – Banco de Cuylandia (documento de producto)\nSección: Condiciones del producto\n\n## Condiciones del producto\n\n| Condición | Valor (ficticio) |\n| --- | --- |\n| Porcentaje de adelanto | Hasta 95 % del valor neto de la factura |\n| Moneda | Soles (S/) |\n| Monto mínimo por factura | S/ 2,000 |\n| Plazo de la factura al momento del adelanto | Entre 15 y 180 días hasta el vencimiento (algunos aceptantes tienen un plazo máximo menor) |\n| Tasa referencial | TEA de 14.5 % a 22.8 %, según la evaluación del cliente y el plazo |\n| Tasa en la campaña | Cada negocio de la campaña tiene una TEA preaprobada dentro de ese rango |\n| Comisión | 0.35 % flat sobre el monto desembolsado |\n| Tiempo de desembolso | Hasta 24 horas hábiles después de la conformidad del aceptante |\n| Garantías | No se solicitan garantías adicionales para facturas de aceptantes calificados |\n\nEl 5 % no adelantado no se pierde: se abona al girador cuando el aceptante paga la factura completa al vencimiento."
+            },
+            {
+              "id": "cuylandia_producto_chunk_001",
+              "fuente": "adelanto_facturas_cuylandia.md",
+              "titulo": "Adelanto de Facturas – Banco de Cuylandia (documento de producto)",
+              "seccion": "Qué es el Adelanto de Facturas (factoring electrónico)",
+              "categoria": "producto",
+              "distancia": 0.368,
+              "texto": "Documento: Adelanto de Facturas – Banco de Cuylandia (documento de producto)\nSección: Qué es el Adelanto de Facturas (factoring electrónico)\n\n## Qué es el Adelanto de Facturas (factoring electrónico)\n\nEl Adelanto de Facturas es el producto de factoring electrónico de Banco de Cuylandia para pequeños negocios. Permite que una empresa reciba hoy el dinero de las facturas negociables que emitió a sus clientes, en lugar de esperar a que venzan.\n\nLa empresa cede al banco el derecho de cobro de la factura. El banco le adelanta un porcentaje del monto y, al vencimiento, cobra la factura directamente a la empresa que debe pagarla.\n\nEs una forma de obtener liquidez a partir de ventas ya realizadas, sin esperar 30, 60 o 90 días para cobrar."
+            },
+            {
+              "id": "cuylandia_producto_chunk_011",
+              "fuente": "adelanto_facturas_cuylandia.md",
+              "titulo": "Adelanto de Facturas – Banco de Cuylandia (documento de producto)",
+              "seccion": "Adelanto de facturas frente a confirming",
+              "categoria": "producto",
+              "distancia": 0.3729,
+              "texto": "Documento: Adelanto de Facturas – Banco de Cuylandia (documento de producto)\nSección: Adelanto de facturas frente a confirming\n\n## Adelanto de facturas frente a confirming\n\n- **Adelanto de facturas (factoring):** lo solicita el proveedor (girador), que tiene facturas por cobrar y quiere adelantar ese cobro.\n- **Confirming:** lo contrata la empresa compradora para gestionar el pago a sus proveedores, quienes pueden adelantar el cobro.\n\nEste documento y la campaña se refieren solo al Adelanto de Facturas."
+            },
+            {
+              "id": "cuylandia_producto_chunk_006",
+              "fuente": "adelanto_facturas_cuylandia.md",
+              "titulo": "Adelanto de Facturas – Banco de Cuylandia (documento de producto)",
+              "seccion": "Cómo se calcula el adelanto",
+              "categoria": "producto",
+              "distancia": 0.381,
+              "texto": "Documento: Adelanto de Facturas – Banco de Cuylandia (documento de producto)\nSección: Cómo se calcula el adelanto\n\n## Cómo se calcula el adelanto\n\nEl interés y la comisión se descuentan al momento del desembolso. El interés se calcula sobre el monto adelantado, por los días que faltan para el vencimiento, usando la TEA del cliente:\n\n- Monto adelantado = valor neto de la factura × 95 %\n- Interés = monto adelantado × ((1 + TEA) ^ (días / 360) − 1)\n- Comisión = monto adelantado × 0.35 %\n- Abono neto al girador = monto adelantado − interés − comisión\n- Saldo pendiente = valor neto de la factura − monto adelantado (se abona al vencimiento)"
+            }
+          ]
+        }
+      }
+    ],
+    "compactacion": [
+      {
+        "antes": 1,
+        "despues": 1,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 3,
+        "despues": 3,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 5,
+        "despues": 5,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 7,
+        "despues": 7,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 9,
+        "despues": 9,
+        "compactacion": false,
+        "resumen": ""
+      },
+      {
+        "antes": 11,
+        "despues": 11,
+        "compactacion": false,
+        "resumen": ""
+      }
+    ],
+    "captura_azure": null
+  }
+]

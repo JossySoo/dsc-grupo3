@@ -1,0 +1,38 @@
+[
+  {
+    "ruc": "20999000011",
+    "razon_social": "Envases Andinos del Norte S.A.C.",
+    "contacto": "Rosa Quispe",
+    "cargo": "Gerente de Finanzas",
+    "segmento": "PYME",
+    "es_nuevo_factoring": true,
+    "tiene_cuenta_cuylandia": true,
+    "tea_preaprobada": 0.169,
+    "linea_preaprobada": 80000,
+    "vigencia_oferta": "2027-03-31"
+  },
+  {
+    "ruc": "20999000029",
+    "razon_social": "Servicios Logísticos Killa S.A.C.",
+    "contacto": "Martín Huamán",
+    "cargo": "Gerente General",
+    "segmento": "PYME",
+    "es_nuevo_factoring": false,
+    "tiene_cuenta_cuylandia": true,
+    "tea_preaprobada": 0.152,
+    "linea_preaprobada": 250000,
+    "vigencia_oferta": "2027-03-31"
+  },
+  {
+    "ruc": "20999000037",
+    "razon_social": "Agroexport Valle Verde E.I.R.L.",
+    "contacto": "Lucía Ccahuana",
+    "cargo": "Jefa de Tesorería",
+    "segmento": "PYME",
+    "es_nuevo_factoring": true,
+    "tiene_cuenta_cuylandia": false,
+    "tea_preaprobada": 0.184,
+    "linea_preaprobada": 40000,
+    "vigencia_oferta": "2027-03-31"
+  }
+]
