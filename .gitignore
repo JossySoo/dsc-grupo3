@@ -8,3 +8,7 @@ data/
 chroma_cuylandia/
 citas_sesion.json
 citas_pruebas.json
+
+# Artefactos que la API regenera al arrancar
+chroma_demo/
+citas_sesion_demo.json

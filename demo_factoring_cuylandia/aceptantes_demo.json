@@ -1,0 +1,82 @@
+[
+  {
+    "ruc": "20999100011",
+    "razon_social": "Supermercados Cuymarket S.A.",
+    "alias": ["Cuymarket"],
+    "clasificacion_sbs": "NORMAL",
+    "elegible": true,
+    "motivo_interno": "Clasificación NORMAL y límite disponible.",
+    "mensaje_cliente": "Aceptante calificado: sus facturas se pueden adelantar.",
+    "plazo_maximo_dias": 120
+  },
+  {
+    "ruc": "20999100029",
+    "razon_social": "Minera Cerro Esperanza S.A.A.",
+    "alias": ["Cerro Esperanza", "Minera Esperanza"],
+    "clasificacion_sbs": "NORMAL",
+    "elegible": true,
+    "motivo_interno": "Clasificación NORMAL y límite disponible.",
+    "mensaje_cliente": "Aceptante calificado: sus facturas se pueden adelantar.",
+    "plazo_maximo_dias": 180
+  },
+  {
+    "ruc": "20999100037",
+    "razon_social": "Cervecería Altiplano S.A.",
+    "alias": ["Altiplano", "Cervecería Altiplano"],
+    "clasificacion_sbs": "CPP",
+    "elegible": true,
+    "motivo_interno": "Clasificación CPP (admitida) y límite disponible.",
+    "mensaje_cliente": "Aceptante calificado: sus facturas se pueden adelantar.",
+    "plazo_maximo_dias": 90
+  },
+  {
+    "ruc": "20999100045",
+    "razon_social": "Constructora Puente Real S.A.C.",
+    "alias": ["Puente Real"],
+    "clasificacion_sbs": "NORMAL",
+    "elegible": true,
+    "motivo_interno": "Clasificación NORMAL y límite disponible.",
+    "mensaje_cliente": "Aceptante calificado: sus facturas se pueden adelantar.",
+    "plazo_maximo_dias": 150
+  },
+  {
+    "ruc": "20999100053",
+    "razon_social": "Farmacias Bienestar Total S.A.C.",
+    "alias": ["Bienestar Total", "Farmacias Bienestar"],
+    "clasificacion_sbs": "NORMAL",
+    "elegible": true,
+    "motivo_interno": "Clasificación NORMAL y límite disponible.",
+    "mensaje_cliente": "Aceptante calificado: sus facturas se pueden adelantar.",
+    "plazo_maximo_dias": 90
+  },
+  {
+    "ruc": "20999100061",
+    "razon_social": "Comercial El Paraíso E.I.R.L.",
+    "alias": ["El Paraíso", "Comercial Paraíso"],
+    "clasificacion_sbs": "DEFICIENTE",
+    "elegible": false,
+    "motivo_interno": "Clasificación DEFICIENTE: no cumple el gate G2.",
+    "mensaje_cliente": "Este aceptante no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña.",
+    "plazo_maximo_dias": null
+  },
+  {
+    "ruc": "20999100079",
+    "razon_social": "Importadora Horizonte Lejano S.A.C.",
+    "alias": ["Horizonte Lejano"],
+    "clasificacion_sbs": "NORMAL",
+    "elegible": false,
+    "motivo_interno": "Clasificación NORMAL, pero el límite asignado al aceptante en la campaña está agotado.",
+    "mensaje_cliente": "Por ahora no hay cupo disponible para facturas de este aceptante en la campaña. El asesor puede revisarlo.",
+    "plazo_maximo_dias": null
+  },
+  {
+    "ruc": "20999100087",
+    "razon_social": "Textil Hilo de Oro S.A.",
+    "alias": ["Hilo de Oro"],
+    "clasificacion_sbs": "DUDOSO",
+    "elegible": false,
+    "motivo_interno": "Clasificación DUDOSO: no cumple el gate G2.",
+    "mensaje_cliente": "Este aceptante no califica en este momento, por lo que sus facturas no se pueden adelantar en la campaña.",
+    "plazo_maximo_dias": null
+  }
+]

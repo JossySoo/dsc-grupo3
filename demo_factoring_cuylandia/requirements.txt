@@ -1,0 +1,23 @@
+# Demo – FactoringExpert · Banco de Cuylandia (ficticio)
+# Agente (mismas versiones de los labs 4 a 6)
+agent-framework-azure-ai==1.0.0rc6
+agent-framework-foundry==1.15.0
+agent-framework-orchestrations==1.4.0
+agent-framework-core==1.26.0
+agent-framework-openai==1.18.2
+chromadb==1.5.9
+azure-identity
+python-dotenv
+pydantic
+
+# Observabilidad (Lab 6)
+microsoft-opentelemetry
+azure-mgmt-applicationinsights
+
+# Guardrail de entrada (Lab 1)
+azure-ai-contentsafety==1.0.0
+requests
+
+# API local e interfaz
+fastapi==0.167.0
+uvicorn==0.55.0
