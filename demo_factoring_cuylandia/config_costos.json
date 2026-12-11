@@ -1,9 +1,9 @@
 {
   "_comentario": "Tarifas por 1 millón de tokens. Actualizar aquí si cambia el precio o el modelo; no hace falta tocar el código.",
-  "modelo_tarifa": "GPT-6 Luna (short context) · Global Standard",
+  "modelo_tarifa": "GPT-5.6 Luna (short context) · Global Standard",
   "fuente": "Azure OpenAI Service – Pricing (azure.microsoft.com), consultado el 11/12/2026",
   "moneda": "USD",
-  "precio_input_por_millon": 0.10,
-  "precio_cached_input_por_millon": 0.01,
-  "precio_output_por_millon": 0.50
+  "precio_input_por_millon": 0.20,
+  "precio_cached_input_por_millon": 0.02,
+  "precio_output_por_millon": 1.20
 }
